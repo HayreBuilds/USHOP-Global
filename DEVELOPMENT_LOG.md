@@ -4,3 +4,4 @@
 - 2026-04-23 09:27:09: Feature: Add category filtering to shop
 - 2026-04-26 20:45:09: UI: Improve modal accessibility
 - 2026-04-27 10:43:09: UI: Improve modal accessibility
+- 2026-04-28 21:05:09: UI: Update Tailwind theme configuration
