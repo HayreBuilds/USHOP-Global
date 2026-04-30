@@ -8,3 +8,4 @@
 - 2026-04-29 10:48:09: Update: Refresh dependencies
 - 2026-04-29 11:45:09: Feature: Add category filtering to shop
 - 2026-04-29 18:56:09: Feature: Add category filtering to shop
+- 2026-04-30 09:48:09: Refactor: Migrate to Next.js 15 App Router
