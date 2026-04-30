@@ -10,3 +10,4 @@
 - 2026-04-29 18:56:09: Feature: Add category filtering to shop
 - 2026-04-30 09:48:09: Refactor: Migrate to Next.js 15 App Router
 - 2026-04-30 18:06:09: Feature: Integrate search functionality
+- 2026-04-30 21:30:09: Refactor: Migrate to Next.js 15 App Router
