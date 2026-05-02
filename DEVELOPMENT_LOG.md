@@ -14,3 +14,4 @@
 - 2026-05-01 14:30:09: Style: Modernize footer design
 - 2026-05-02 13:54:09: Fix: Handle API timeout gracefully
 - 2026-05-02 17:30:09: Feature: Add wishlist functionality
+- 2026-05-02 20:26:09: Performance: Lazy load images in product list
