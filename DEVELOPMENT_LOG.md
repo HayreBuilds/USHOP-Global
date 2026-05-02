@@ -13,3 +13,4 @@
 - 2026-04-30 21:30:09: Refactor: Migrate to Next.js 15 App Router
 - 2026-05-01 14:30:09: Style: Modernize footer design
 - 2026-05-02 13:54:09: Fix: Handle API timeout gracefully
+- 2026-05-02 17:30:09: Feature: Add wishlist functionality
