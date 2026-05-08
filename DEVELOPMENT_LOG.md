@@ -25,3 +25,4 @@
 - 2026-05-06 21:20:09: Feature: Add Firebase auth listener
 - 2026-05-08 09:00:09: Feature: Add wishlist functionality
 - 2026-05-08 11:41:09: Docs: Update README with setup instructions
+- 2026-05-08 15:37:09: Docs: Update README with setup instructions
