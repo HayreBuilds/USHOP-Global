@@ -23,3 +23,4 @@
 - 2026-05-06 14:58:09: Feature: Integrate search functionality
 - 2026-05-06 15:15:09: Fix: Resolve cart state sync issue
 - 2026-05-06 21:20:09: Feature: Add Firebase auth listener
+- 2026-05-08 09:00:09: Feature: Add wishlist functionality
