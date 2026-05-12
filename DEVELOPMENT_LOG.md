@@ -28,3 +28,4 @@
 - 2026-05-08 15:37:09: Docs: Update README with setup instructions
 - 2026-05-11 19:22:09: Feature: Add wishlist functionality
 - 2026-05-12 10:20:09: Refactor: Migrate to Next.js 15 App Router
+- 2026-05-12 14:48:09: Performance: Lazy load images in product list
