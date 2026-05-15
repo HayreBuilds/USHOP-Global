@@ -31,3 +31,4 @@
 - 2026-05-12 14:48:09: Performance: Lazy load images in product list
 - 2026-05-12 16:58:09: Cleanup: Remove unused legacy-static components
 - 2026-05-15 10:56:09: Feature: Add category filtering to shop
+- 2026-05-15 18:28:09: Refactor: Centralize state management
