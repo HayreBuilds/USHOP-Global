@@ -30,3 +30,4 @@
 - 2026-05-12 10:20:09: Refactor: Migrate to Next.js 15 App Router
 - 2026-05-12 14:48:09: Performance: Lazy load images in product list
 - 2026-05-12 16:58:09: Cleanup: Remove unused legacy-static components
+- 2026-05-15 10:56:09: Feature: Add category filtering to shop
