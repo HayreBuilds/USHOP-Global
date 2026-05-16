@@ -32,3 +32,4 @@
 - 2026-05-12 16:58:09: Cleanup: Remove unused legacy-static components
 - 2026-05-15 10:56:09: Feature: Add category filtering to shop
 - 2026-05-15 18:28:09: Refactor: Centralize state management
+- 2026-05-16 13:01:09: Style: Modernize footer design
