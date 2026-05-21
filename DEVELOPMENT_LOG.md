@@ -36,3 +36,4 @@
 - 2026-05-16 15:21:09: Refactor: Migrate to Next.js 15 App Router
 - 2026-05-17 14:48:09: Style: Adjust navbar responsiveness
 - 2026-05-17 18:26:09: Feature: Add wishlist functionality
+- 2026-05-21 15:01:09: Feature: Integrate search functionality
