@@ -41,3 +41,4 @@
 - 2026-05-21 21:23:09: Feature: Implement user profile editing
 - 2026-05-22 10:46:09: Feature: Add Firebase auth listener
 - 2026-05-22 13:17:09: Refactor: Migrate to Next.js 15 App Router
+- 2026-05-22 21:41:09: Feature: Add category filtering to shop
