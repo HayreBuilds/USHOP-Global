@@ -50,3 +50,4 @@
 - 2026-05-27 09:02:09: Fix: Resolve cart state sync issue
 - 2026-05-27 20:24:09: Refactor: Optimize product grid layout
 - 2026-05-28 09:28:09: Docs: Update README with setup instructions
+- 2026-05-28 21:15:09: Feature: Add wishlist functionality
