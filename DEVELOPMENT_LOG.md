@@ -49,3 +49,4 @@
 - 2026-05-26 19:54:09: Refactor: Centralize state management
 - 2026-05-27 09:02:09: Fix: Resolve cart state sync issue
 - 2026-05-27 20:24:09: Refactor: Optimize product grid layout
+- 2026-05-28 09:28:09: Docs: Update README with setup instructions
